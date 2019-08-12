@@ -8,6 +8,8 @@
 | Jantar          |   AM01  |       |  AM01 |        |  AM01 |        |         |     
 
 
+**Legendas** <br>
+
  CF   = 2 Pães / 2 Ovo / 1 Aveia / Leite / 1 Banana.            <br>
  AM01 = Feijão / Arroz / Frango / Banana / Macarrão / Salada.   <br>
  AM02 = Feijão / Arroz / Frango / Banana / Batata Doce / Salada. <br>
